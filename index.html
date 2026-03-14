@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abdelrahman Saber | Frontend Developer Portfolio</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.css">
+    <link rel="stylesheet" href="assets/css/style.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  </head>
+  <body>
+    <!-- ================= NAVBAR ================= -->
+    <header class="header">
+      <nav class="nav container">
+        <div class="nav__logo">AS<span>.</span></div>
+        <button class="nav__toggle" aria-label="Toggle navigation">
+          <span></span><span></span>
+        </button>
+        <ul class="nav__list">
+          <li><a href="#home" class="nav__link active">Home</a></li>
+          <li><a href="#about" class="nav__link">About</a></li>
+          <li><a href="#education" class="nav__link">Education</a></li>
+          <li><a href="#skills" class="nav__link">Skills</a></li>
+          <li><a href="#experience" class="nav__link">Experience</a></li>
+          <li><a href="#services" class="nav__link">Services</a></li>
+          <li><a href="#projects" class="nav__link">Projects</a></li>
+          <li><a href="#testimonials" class="nav__link">Testimonials</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Floating action button -->
+    <button class="fab fab--contact" data-scroll-to="#home" aria-label="Contact Abdelrahman">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ================= HOME ================= -->
+    <section id="home" class="section hero">
+      <div class="hero__bg"></div>
+      <div class="container hero__content reveal-up">
+        <div class="hero__text">
+          <p class="hero__eyebrow">👋 Hello, I'm</p>
+          <h1 class="hero__title">Abdelrahman Saber</h1>
+          <h2 class="hero__subtitle">
+            <span class="hero__role-typed" data-roles='["Frontend Developer","Angular Developer"]'></span>
+          </h2>
+          <p class="hero__description">
+            Front-End Developer specializing in Angular.
+          </p>
+          <div class="hero__actions">
+            <button class="btn btn--primary ripple" data-scroll-to="#projects">
+              View Projects
+            </button>
+            <button class="btn btn--outline ripple">
+              <a href="assets/pdf/Abdelrahman Saber CVv2 (2).pdf" download><i class="fas fa-download me-2"></i>Download CV</a>
+            </button>
+          </div>
+          <div class="hero__socials">
+            <a href="https://github.com/Abdelrahman-development" target="_blank" class="social__link" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/abdelrahman-saber-710912251/"  target="_blank" class="social__link" aria-label="LinkedIn">
+             <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:abdelrahman.saber.dev@gmail.com" target="_blank" class="social__link" aria-label="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+            <a href="tel:+01155278253" target="_blank" class="social__link" aria-label="Phone">
+              <i class="fas fa-phone"></i>
+            </a>
+          </div>
+        </div>
+        <div class="hero__visual reveal-left">
+          <div class="hero__image-card">
+            <div class="hero__orb hero__orb--one"></div>
+            <div class="hero__orb hero__orb--two"></div>
+            <img
+              src="assets/img/WhatsApp_Image_2026-02-19_at_10.27.36_PM-removebg-preview (1).png"
+              alt="Abdelrahman Saber portrait"
+              class="hero__image"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+<section id="about" class="section">
+  <div class="container section__inner">
+
+    <div class="section__header reveal-up">
+      <span class="section__icon">GET TO KNOW ME</span>
+      <h2 class="section__title">About Me</h2>
+      <div class="title-line"></div>
+    </div>
+
+    <div class="about__grid">
+
+      <!-- IMAGE SIDE -->
+      <div class="about__image-wrapper reveal-right">
+
+        <div class="about__image">
+          <div class="about-img-placeholder">
+            <i class="fas fa-code"></i>
+          </div>
+
+        </div>
+        <div class="about-stats">
+
+          <div class="stat-item">
+            <span class="stat-number" data-count="1">2+</span>
+            <span class="stat-label">Years Learning</span>
+          </div>
+
+          <div class="stat-item">
+            <span class="stat-number" data-count="3">4+</span>
+            <span class="stat-label">Projects</span>
+          </div>
+
+          <div class="stat-item">
+            <span class="stat-number" data-count="2">2+</span>
+            <span class="stat-label">Trainings</span>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- TEXT SIDE -->
+      <div class="about__content reveal-left">
+
+        <p class="about__text">
+          I'm Abdelrahman Saber, a Front-End Developer and Computer Science student at October 6 University.
+          I focus on building modern, responsive, and user-friendly web applications using Angular,
+          TypeScript, and modern frontend technologies.
+        </p>
+
+        <p class="about__text">
+          I focus on building responsive and interactive web applications using Angular and modern
+          frontend technologies. I write clean, maintainable code and follow industry best practices.
+        </p>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!-- ================= EDUCATION ================= -->
+    <section id="education" class="section section--alt">
+      <div class="container section__inner">
+        <div class="section__header reveal-up">
+          <p class="section__subtitle">
+             My Academic Background
+          </p>
+          <h2 class="section__title">Education</h2>
+           <div class="title-line"></div>
+        </div>
+        <div class="timeline">
+          <div class="timeline__line"></div>
+          <article class="timeline__item reveal-up">
+            <div class="timeline__dot"><img src="assets/img/o6u-removebg-preview.png" alt=""></div>
+            <div class="timeline__card">
+              <h3 class="timeline__title">October 6 University</h3>
+              <p class="timeline__role">
+                Bachelor's in Computer Science &amp; Information Systems
+              </p>
+              <p class="timeline__meta">Grade: Excellent | 2023 – 2027</p>
+              <!-- <p class="timeline__meta">Grade: Excellent</p> -->
+              <p class="timeline__description">
+                Building a strong foundation in algorithms, data structures, databases, and software
+                engineering, with a focus on web technologies and modern development practices.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section id="skills" class="section">
+      <div class="container section__inner">
+        <div class="section__header reveal-up">
+          <p class="section__subtitle">
+           What I Bring To The Table
+          </p>
+          <h2 class="section__title">My Skills</h2>
+          <div class="title-line"></div>
+        </div>
+        <div class="skills__grid">
+          <div class="skills__column reveal-right">
+            <h3 class="skills__heading">Technical Skills</h3>
+            <div class="skills__circles">
+              <div class="skill-circle" data-percent="95">
+                <span class="skill-circle__label">HTML</span>
+              </div>
+              <div class="skill-circle" data-percent="90">
+                <span class="skill-circle__label">CSS</span>
+              </div>
+              <div class="skill-circle" data-percent="88">
+                <span class="skill-circle__label">JavaScript</span>
+              </div>
+              <div class="skill-circle" data-percent="85">
+                <span class="skill-circle__label">Bootstrap</span>
+              </div>
+              <div class="skill-circle" data-percent="85">
+                <span class="skill-circle__label">TypeScript</span>
+              </div>
+              <div class="skill-circle" data-percent="80">
+                <span class="skill-circle__label">Angular</span>
+              </div>
+              <div class="skill-circle" data-percent="80">
+                <span class="skill-circle__label">Git&GitHub</span>
+              </div>
+            </div>
+          </div>
+          <div class="skills__column reveal-left">
+            <h3 class="skills__heading">Soft Skills</h3>
+            <div class="skill-bar" data-percent="90">
+              <div class="skill-bar__header">
+                <span>Problem Solving</span>
+                <span class="skill-bar__value">0%</span>
+              </div>
+              <div class="skill-bar__track">
+                <div class="skill-bar__fill"></div>
+              </div>
+            </div>
+            <div class="skill-bar" data-percent="88">
+              <div class="skill-bar__header">
+                <span>Teamwork</span>
+                <span class="skill-bar__value">0%</span>
+              </div>
+              <div class="skill-bar__track">
+                <div class="skill-bar__fill"></div>
+              </div>
+            </div>
+            <div class="skill-bar" data-percent="85">
+              <div class="skill-bar__header">
+                <span>Time Management</span>
+                <span class="skill-bar__value">0%</span>
+              </div>
+              <div class="skill-bar__track">
+                <div class="skill-bar__fill"></div>
+              </div>
+            </div>
+            <div class="skill-bar" data-percent="87">
+              <div class="skill-bar__header">
+                <span>Communication</span>
+                <span class="skill-bar__value">0%</span>
+              </div>
+              <div class="skill-bar__track">
+                <div class="skill-bar__fill"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section id="experience" class="section section--alt">
+      <div class="container section__inner">
+        <div class="section__header reveal-up">
+          <p class="section__subtitle">
+            My Training & Experience
+          </p>
+          <h2 class="section__title">Work Experience</h2>
+          <div class="title-line"></div>
+        </div>
+        <div class="timeline">
+          <div class="timeline__line"></div>
+
+          <article class="timeline__item reveal-right">
+            <div class="timeline__dot"><img src="assets/img/DEPI_im-removebg-preview.png" alt=""></div>
+            <div class="timeline__card">
+              <p class="timeline__meta">Nov 2025 – Jul 2026</p>
+              <h3 class="timeline__title">Front-End Development - Angular</h3>
+              <p class="timeline__role">Digital Egypt Pioneers Initiative (DEPI)</p>
+              <div class="car-section">
+                <div class="car-item">
+                        <span class="car-label challenge"><i class="fas fa-exclamation-circle me-1"></i>Challenge</span>
+                        <p>Building modern, dynamic web applications using Angular for the Digital Egypt Pioneers Initiative.</p>
+                    </div>
+                    <div class="car-item">
+                        <span class="car-label action"><i class="fas fa-cogs me-1"></i>Action</span>
+                        <p>Developed responsive websites using Angular framework with Bootstrap, focusing on component-based architecture and dynamic UI.</p>
+                    </div>
+                    <div class="car-item">
+                        <span class="car-label result"><i class="fas fa-check-circle me-1"></i>Result</span>
+                        <p>Delivered production-ready, dynamic and responsive web interfaces with clean, maintainable code.</p>
+                    </div>
+                </div>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal-left">
+            <div class="timeline__dot"><img src="assets/img/NTI-removebg-preview.png" alt=""></div>
+            <div class="timeline__card">
+              <p class="timeline__meta">Summer 2025</p>
+              <h3 class="timeline__title">Web Design</h3>
+              <p class="timeline__role">National Telecommunication Institute (NTI)</p>
+              <div class="car-section">
+                <div class="car-item">
+                    <span class="car-label challenge"><i class="fas fa-exclamation-circle me-1"></i>Challenge</span>
+                    <p>Build responsive and interactive web pages while ensuring clean structure and dynamic data integration.</p>
+                </div>
+                <div class="car-item">
+                    <span class="car-label action"><i class="fas fa-cogs me-1"></i>Action</span>
+                    <p>Developed websites using HTML, CSS, Bootstrap, and JavaScript; integrated APIs and managed code using Git & GitHub.</p>
+                </div>
+                <div class="car-item">
+                    <span class="car-label result"><i class="fas fa-check-circle me-1"></i>Result</span>
+                    <p>Delivered responsive, user-friendly web pages with dynamic content and maintainable code following best practices.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section id="services" class="section">
+      <div class="container section__inner">
+        <div class="section__header reveal-up">
+          <p class="section__subtitle">
+            What I Offer
+          </p>
+          <h2 class="section__title">Services</h2>
+          <div class="title-line"></div>
+        </div>
+        <div class="services__grid">
+          <article class="service-card reveal-up">
+            <div class="service-card__icon">💻</div>
+            <h3 class="service-card__title">Frontend Development</h3>
+            <p class="service-card__text">
+              Building dynamic, responsive, and high-performance user interfaces using Angular framework and modern frontend technologies.
+            </p>
+             <ul class="service-list">
+                <li>Angular Applications</li>
+                <li>Responsive UI with Bootstrap</li>
+                <li>TypeScript Development</li>
+              </ul>
+          </article>
+          <article class="service-card reveal-up">
+            <div class="service-card__icon"><i class="fa-brands fa-angular"></i></div>
+            <h3 class="service-card__title">Angular Applications</h3>
+            <p class="service-card__text">
+             Developing scalable and maintainable single-page applications using Angular architecture and best practices.
+            </p>
+            <ul class="service-list">
+                <li>Component-Based Architecture</li>
+                <li>Routing & State Management</li>
+                <li>REST API Consumption</li>
+            </ul>
+          </article>
+          <article class="service-card reveal-up">
+            <div class="service-card__icon">📱</div>
+            <h3 class="service-card__title">Responsive Web Design</h3>
+            <p class="service-card__text">
+              Ensuring every website looks and works flawlessly on all devices, from desktops to tablets and mobile phones.
+            </p>
+            <ul class="service-list">
+                <li>Mobile-First Approach</li>
+                <li>Bootstrap / CSS3 Layouts</li>
+                <li>Cross-Browser Compatibility</li>
+            </ul>
+          </article>
+          <article class="service-card reveal-up">
+            <div class="service-card__icon">🔌</div>
+            <h3 class="service-card__title">API Integration</h3>
+            <p class="service-card__text">
+             Connecting frontend applications with backend services to deliver dynamic and real-time data.
+            </p>
+            <ul class="service-list">
+                <li>RESTful API Integration</li>
+                <li>JSON Data Handling</li>
+                <li>Error Handling & Data Validation</li>
+           </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects" class="section section--alt">
+      <div class="container section__inner">
+        <div class="section__header reveal-up">
+          <p class="section__subtitle">
+            My Recent Work
+          </p>
+          <h2 class="section__title">Projects</h2>
+          <div class="title-line"></div>
+        </div>
+
+        <!-- Featured Project Slider -->
+        <div class="featured-slider reveal-up">
+          <button class="slider__arrow slider__arrow--prev" data-slider="featured">
+            ◀
+          </button>
+          <div class="featured-slider__viewport">
+            <div class="featured-slider__track">
+              <article class="featured-slide" data-project="0">
+                <img
+                  src="assets/img/E-Commerce .png"
+                  alt="E-Commerce Project"
+                />
+                <div class="featured-slide__content">
+                  <h3>E-Commerce</h3>
+                  <p>Responsive online store built with HTML, CSS, and Bootstrap.</p>
+                </div>
+              </article>
+              <article class="featured-slide" data-project="1">
+                <img
+                  src="assets/img/Bakery.png"
+                  alt="Bakery Project"
+                />
+                <div class="featured-slide__content">
+                  <h3>Bakery</h3>
+                  <p>Warm bakery landing page with elegant typography and imagery.</p>
+                </div>
+              </article>
+              <article class="featured-slide" data-project="2">
+                <img
+                  src="assets/img/posts.png"
+                  alt="Posts Project"
+                />
+                <div class="featured-slide__content">
+                  <h3>Posts</h3>
+                  <p>Interactive posts board with filtering and tag-based navigation.</p>
+                </div>
+              </article>
+              <article class="featured-slide" data-project="3">
+                <img
+                  src="assets/img/Restaurant.png"
+                  alt="Restaurant Project"
+                />
+                <div class="featured-slide__content">
+                  <h3>Restaurant</h3>
+                  <p>Menu-focused restaurant page with appetizing visuals and layout.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+          <button class="slider__arrow slider__arrow--next" data-slider="featured">
+            ▶
+          </button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects__grid">
+          <article class="project-card reveal-up">
+            <div class="project-card__image-wrapper">
+              <img
+                src="assets/img/E-Commerce .png"
+                alt="E-Commerce Project"
+                class="project-card__image"
+              />
+              <div class="project-card__overlay">
+                <div class="project-card__tags">HTML · CSS · Bootstrap</div>
+                <div class="project-card__actions">
+                  <a href="#" class="btn btn--ghost">💻 GitHub</a>
+                  <a href="#" class="btn btn--primary">🚀 Live Demo</a>
+                </div>
+              </div>
+            </div>
+            <h3 class="project-card__title">E-Commerce</h3>
+          </article>
+
+          <article class="project-card reveal-up">
+            <div class="project-card__image-wrapper">
+              <img
+                src="assets/img/Bakery.png"
+                alt="Bakery Project"
+                class="project-card__image"
+              />
+              <div class="project-card__overlay">
+                <div class="project-card__tags">HTML · CSS</div>
+                <div class="project-card__actions">
+                  <a href="#" class="btn btn--ghost">💻 GitHub</a>
+                  <a href="#" class="btn btn--primary">🚀 Live Demo</a>
+                </div>
+              </div>
+            </div>
+            <h3 class="project-card__title">Bakery</h3>
+          </article>
+
+          <article class="project-card reveal-up">
+            <div class="project-card__image-wrapper">
+              <img
+                src="assets/img/posts.png"
+                alt="Posts Project"
+                class="project-card__image"
+              />
+              <div class="project-card__overlay">
+                <div class="project-card__tags">HTML · CSS · JavaScript</div>
+                <div class="project-card__actions">
+                  <a href="#" class="btn btn--ghost">💻 GitHub</a>
+                  <a href="#" class="btn btn--primary">🚀 Live Demo</a>
+                </div>
+              </div>
+            </div>
+            <h3 class="project-card__title">Posts</h3>
+          </article>
+
+          <article class="project-card reveal-up">
+            <div class="project-card__image-wrapper">
+              <img
+                src="assets/img/Restaurant.png"
+                alt="Restaurant Project"
+                class="project-card__image"
+              />
+              <div class="project-card__overlay">
+                <div class="project-card__tags">HTML · CSS · JavaScript</div>
+                <div class="project-card__actions">
+                  <a href="#" class="btn btn--ghost">💻 GitHub</a>
+                  <a href="#" class="btn btn--primary">🚀 Live Demo</a>
+                </div>
+              </div>
+            </div>
+            <h3 class="project-card__title">Restaurant</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section id="testimonials" class="section sec-test">
+      <div class="container section__inner">
+        <div class="section__header reveal-up">
+          <p class="section__subtitle">
+            WHAT PEOPLE SAY
+          </p>
+          <h2 class="section__title">Testimonials</h2>
+          <div class="title-line"></div>
+        </div>
+
+        <div class="testimonial-slider reveal-up" data-slider="testimonials">
+          <button class="slider__arrow slider__arrow--prev">◀</button>
+          <div class="testimonial-slider__viewport">
+            <div class="testimonial-slider__track">
+              <article class="testimonial">
+                <p class="testimonial__text">
+                  “Abdelrahman consistently delivered clean and creative web designs during his training.
+                  His attention to detail and willingness to iterate made every interface feel polished and
+                  user-friendly.”
+                </p>
+                <div class="testimonial__meta">
+                  <h3 class="testimonial__name">NTI Instructor</h3>
+                  <p class="testimonial__role">Web Design training</p>
+                  <div class="testimonial__rating">⭐⭐⭐⭐⭐</div>
+                </div>
+              </article>
+
+              <article class="testimonial">
+                <p class="testimonial__text">
+                  “He quickly picked up Angular best practices and applied them to real projects. Abdelrahman
+                  is a strong team player who writes maintainable code and cares deeply about UX.”
+                </p>
+                <div class="testimonial__meta">
+                  <h3 class="testimonial__name">DEPI Instructor</h3>
+                  <p class="testimonial__role">Frontend / Angular training</p>
+                  <div class="testimonial__rating">⭐⭐⭐⭐⭐</div>
+                </div>
+              </article>
+
+              <article class="testimonial">
+                <p class="testimonial__text">
+                  “Abdelrahman stands out for his problem-solving mindset and disciplined work ethic. His
+                  academic performance and practical projects show a strong future in software development.”
+                </p>
+                <div class="testimonial__meta">
+                  <h3 class="testimonial__name">Dr. Mohammed Maher</h3>
+                  <p class="testimonial__role">Professor, Computer Science</p>
+                  <div class="testimonial__rating">⭐⭐⭐⭐⭐</div>
+                </div>
+              </article>
+            </div>
+          </div>
+          <button class="slider__arrow slider__arrow--next">▶</button>
+        </div>
+
+        <div class="testimonial-slider__dots" data-slider-dots="testimonials"></div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="section section--alt">
+      <div class="container section__inner">
+        <div class="section__header reveal-up">
+          <p class="section__subtitle">
+            LET'S WORK TOGETHER
+          </p>
+          <h2 class="section__title">Contact</h2>
+          <div class="title-line"></div>
+        </div>
+        <div class="contact__grid">
+          <form class="contact__form reveal-right">
+            <div class="input-group">
+              <input type="text" id="name" required />
+              <label for="name">Your Name</label>
+              <span class="input-group__focus"></span>
+            </div>
+            <div class="input-group">
+              <input type="email" id="email" required />
+              <label for="email">Your Email</label>
+              <span class="input-group__focus"></span>
+            </div>
+            <div class="input-group">
+              <input type="text" id="subject" required />
+              <label for="subject">Subject</label>
+              <span class="input-group__focus"></span>
+            </div>
+            <div class="input-group">
+              <textarea id="message" rows="4" required></textarea>
+              <label for="message">Your Message</label>
+              <span class="input-group__focus"></span>
+            </div>
+            <button type="submit" class="btn btn--primary ripple contact__submit">
+              Send Message
+              <span class="btn__spinner"></span>
+            </button>
+          </form>
+
+          <div class="contact__info reveal-left">
+            <div class="contact__card">
+              <h3>Direct Contacts</h3>
+              <ul class="contact__list">
+                <li>
+                  <span class="ic-contact"><i class="fas fa-envelope"></i></span>
+                  <a href="mailto:example@email.com">abdelrahman.saber.dev@gmail.com</a>
+                </li>
+                <li>
+                  <span class="ic-contact"><i class="fas fa-phone"></i></span>
+                  <a href="tel:+201234567890">011 5527 8253</a>
+                </li>
+                <li>
+                  <span class="ic-contact"><i class="fas fa-map-marker-alt"></i></span>
+                  <span>Cairo, Egypt</span>
+                </li>
+              </ul>
+            </div>
+            <div class="contact__card">
+              <h3>Online</h3>
+              <div class="contact__socials">
+                <a href="https://github.com/Abdelrahman-development" class="social__link"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/abdelrahman-saber-710912251/" class="social__link"><i class="fa-brands fa-linkedin-in"></i></a>
+              </div>
+              <p class="contact__note">
+                Available for freelance work, internships, and frontend collaborations.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+     <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__brand">AS<span>.</span></div>
+        <p class="footer__text">
+          © <span id="year"></span> Abdelrahman Saber. Built with HTML, CSS &amp; JavaScript.
+        </p>
+        <button class="footer__top" data-scroll-to="#home">↑ Back to top</button>
+      </div>
+    </footer> 
+
+
+    <script src="assets/js/bootstrap.bundle.js"></script>
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
+
